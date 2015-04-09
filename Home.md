@@ -3,7 +3,7 @@
 Indelible FS is a distributed, scalable storage management system.  Indelible FS provides a complete storage system, including traditional file system, object storage and virtual disks.  It is scalable, distributed and easy to use.  Indelible FS integrates backup and data deduplication into the basic file system removing the need for additional software for data safety.  Indelible FS is distributed, caching data where it needs to be accessed automatically.
 Indelible FS is designed to be scalable from single server to cloud scale.  It enables the use of commodity hardware with enterprise level stability through advanced software design.  Indelible FS is well suited for cloud providers and is designed to manage storage at the petabyte level and beyond.  It has support for secure multi-tenant operations built in, unlike most storage systems.  It is also designed to support hybrid operations, allowing users to store data in their local systems and backup or offload to a cloud provider.
 
-Indelible FS is being released under the Apache License, and is freely available to use and modify.  Indelible FS runs on Linux and supports Red Hat, Debian, Ubuntu and Centos.
+Indelible FS is being released under the Apache License, and is freely available to use and modify.  Indelible FS runs on Linux and supports Red Hat, Debian, Ubuntu and Centos. Please visit the [Indelible FS web page](http://www.indeliblefs.com) for information on consulting, support and service.
 
 ## Benefits
 
