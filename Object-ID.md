@@ -23,3 +23,5 @@ All Indelible objects have an OID except for OID Generators which have a Generat
 <tr><td>Uniquifier</td><td>4</td></tr>
 <tr><td>Reserved</td><td>2</td></tr>
 </table>
+
+[ObjectID JavaDoc](http://igeekinc.github.io/iGeekCommon/javadoc/index.html?com/igeekinc/indelible/oid/ObjectID.html)
