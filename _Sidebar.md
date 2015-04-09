@@ -1,7 +1,7 @@
-Installation
+[[Installation]]
 
-Operation
+[[Operation]]
 
-Architecture
+[[Architecture]]
 
-Developers
+[[Developers]]
