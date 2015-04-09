@@ -7,7 +7,8 @@ Distributed generation
 
 Non-informative – an OID is just an OID, not a disk address, host reference, etc.
 
-Uses a [[generator ID]] + timestamp + uniquifier to be unique
+Uses a [[generator ID]] + timestamp + uniquifier to be unique.  Generator ID provides global uniqueness, 
+ObjectIDFactory ensures that OIDs produced with a given generator ID are unique.
 
 OIDs are typed for convenience
 
