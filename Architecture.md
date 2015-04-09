@@ -9,3 +9,5 @@
 [[Data Mover]] - Moves data between Indelible FS servers and clients, choosing the highest performance path
 
 [[Uniblock]] - Bottom level of Indelible FS, provides Content Addressable Storage (CAS)
+
+[[IndelibleFS]] - Hierarchical filesystem layer (POSIX compatible)
