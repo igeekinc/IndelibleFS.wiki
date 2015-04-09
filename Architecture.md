@@ -1,6 +1,6 @@
 # Indelible FS Architecture
 
-[[Object ID's]] - All Indelible Objects are identified by a globally unique ID called an Indelible Object ID
+[[Object ID]] - All Indelible Objects are identified by a globally unique ID called an Indelible Object ID
 
 [[Authentication Server]] - Authenticates and authorizes communications between Indelible FS components
 
