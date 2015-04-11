@@ -2,6 +2,8 @@
 
 [[Object ID]] - All Indelible Objects are identified by a globally unique ID called an Indelible Object ID
 
+[[Version]] - All Indelible Objects have one or more versions that can be accessed.
+
 [Firehose] (https://github.com/igeekinc/iGeekCommon/wiki/Firehose) - Asynchronous RPC mechanism used to connect Indelible FS components
 
 [[Authentication Server]] - Authenticates and authorizes communications between Indelible FS components
