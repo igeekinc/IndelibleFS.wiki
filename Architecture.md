@@ -10,6 +10,8 @@
 
 [[Data Mover]] - Moves data between Indelible FS servers and clients, choosing the highest performance path
 
+[[Immutable Objects]] - Indelible FS Objects are "immutable" - once a Object ID/Version ID tuple has been committed, the data and meta-data associated with that tuple can be deleted but not changed.
+
 [[Uniblock]] - Bottom level of Indelible FS, provides Content Addressable Storage (CAS)
 
 [[IndelibleFS]] - Hierarchical filesystem layer (POSIX compatible)
