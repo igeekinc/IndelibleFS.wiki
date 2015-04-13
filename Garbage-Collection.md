@@ -14,3 +14,4 @@ If an Object Z with versions V1 and V3 is created, if a Snapshot V2 is created b
 
 If an Object W with versions V1, V3, V4 is created and Snapshots V2 and V3 are created, V1, V3 and V4 will be kept until  a version > V5 is created OR one of the Snapshots is released.  If, for example, Snapshot V3 is released, then W/V3 will be eligible for release.
 
+Versions that are currently in use in a transaction will be ineligible for release until the transaction finishes.
