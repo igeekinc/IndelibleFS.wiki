@@ -14,4 +14,8 @@
 
 [[Uniblock]] - Bottom level of Indelible FS, provides Content Addressable Storage (CAS)
 
+[[Transactions]] - Indelible FS is a transaction based filesystem and supports very large transactions
+
 [[IndelibleFS]] - Hierarchical filesystem layer (POSIX compatible)
+
+[[Garbage Collection]]
