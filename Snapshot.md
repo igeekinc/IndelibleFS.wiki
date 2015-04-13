@@ -1,0 +1,3 @@
+#Snapshot
+
+A Snapshot is a moment in time, defined by an [[IndelibleVersion]] that specified that the state of an Indelible FS [[Volume]] or Volumes be kept.  Snapshots may be defined after KeepAllTime (see [[Garbage Collection]]) but there are no guarantees that the snapshot will be exactly the state of the filesystem at that time since versions that were not part of a snapshotted version may have been released.
