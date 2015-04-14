@@ -8,5 +8,5 @@ Uniblock supports versioned and unversioned segments.
 
 Segments may be retrieved by CASIdentifier (hash value) or by Object ID.
 
-Each Indelible FS instance has a single Uniblock CASStoreManager instance.  The CASStoreManager allocates CASStoreCollection connections to Collections and 
+Each Indelible FS instance has a single Uniblock [CASStoreManager] (http://igeekinc.github.io/IndelibleFS/javadoc/index.html?com/igeekinc/indelible/indeliblefs/uniblock/casstore/CASStoreManager.html) instance.  The CASStoreManager allocates CASStoreCollection connections to Collections and 
 stores data using [[CASStore]] plugins.  There may be multiple CASStores attached to a CASStoreManager and they may use different implementations.  CASStores may be local or remote.
