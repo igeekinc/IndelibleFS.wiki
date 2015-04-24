@@ -9,7 +9,7 @@ A volume has a set of core metadata in the resource named `com.igeekinc.indelibl
 --------------|---|-------------|
 |com.igeekinc.indelible.indeliblefs.core.volumeName|Name of the volume|Y|
 
-A volume may have snapshots defined on it.  A snapshot identifies a [[version]] that should be kept.  Versions are kept in the resource named `com.igeekinc.indelible.indeliblefs.core.volumeSnapshots`
+A volume may have snapshots defined on it.  A snapshot identifies a [[version]] that should be kept.  Snapshots are defined in the resource named `com.igeekinc.indelible.indeliblefs.core.volumeSnapshots`
 
 
 [[Javadoc|http://igeekinc.github.io/IndelibleFSClient/javadoc/com/igeekinc/indelible/indeliblefs/IndelibleFSVolumeIF.html]]
