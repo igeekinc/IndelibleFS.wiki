@@ -1,7 +1,7 @@
 Volume
 ======
 
-A volume is a collection of [[IndelibleFSFileObject]]s identified by an [[IndelibleFSObjectID]] with associated metadata.
+A volume is a collection of [[IndelibleFSFileObject|IndelibleFSObject]]s identified by an [[IndelibleFSObjectID|Object-ID]] with associated metadata.
 
 A volume has a set of core metadata in the resource named `com.igeekinc.indelible.indeliblefs.core.volumeResources`. Some of these properties are read-only.  The following properties are defined
 
