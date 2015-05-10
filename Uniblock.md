@@ -4,7 +4,7 @@ Uniblock is Indelible's bottom layer data store.  Uniblock stores variable lengt
 
 Uniblock also provides the [[Collection]] abstraction, which is equivalent to a volume.  A Collection consists of a set of segments and a meta data resource, identified by a CASCollectionID [[Object ID]].
 
-Uniblock supports versioned and unversioned segments.
+Uniblock supports versioned and unversioned segments.  Unversioned segments are assigned a CASSegmentID (Object ID) when they are stored.  Versioned segments are stored with an ObjectID provided when the segment is created.
 
 Segments may be retrieved by CASIdentifier (hash value) or by Object ID.
 
