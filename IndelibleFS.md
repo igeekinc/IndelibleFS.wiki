@@ -12,3 +12,7 @@ Volumes contain a single file system and have their own policies and ownership.
 [[IndelibleFileNode]] - a file in an IndelibleFS Volume
 
 [[IndelibleSymlinkNode]] - a symbolic link in an Indelible FS Volume
+
+## Implementations
+
+The current implementation [[IndelibleFSCAS]] uses a SQL database backend (typically PostgreSQL) to store some of the metadata and manage transactions.
